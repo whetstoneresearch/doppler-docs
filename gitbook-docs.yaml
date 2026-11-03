@@ -1,0 +1,13 @@
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+version: 1
+
+site:
+  title: Doppler Docs
+  structure:
+    - type: space
+      key: space-docs
+      title: Doppler Docs
+      path: docs
+      default: true
+      content:
+        directory: ./
